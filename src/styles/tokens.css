@@ -1,0 +1,40 @@
+:root {
+  /* Warna dasar (kontras >= 4,5:1 WCAG AA) */
+  --color-bg: #ffffff;
+  --color-surface: #f4f7f8;
+  --color-surface-strong: #e3ecef;
+  --color-border: #8fa3ad;
+
+  --color-text: #141b1f;
+  --color-text-muted: #3e4c54;
+
+  --color-primary: #114b5f;
+  --color-primary-hover: #0b3948;
+  --color-on-primary: #ffffff;
+
+  --color-warning-bg: #fff6db;
+  --color-warning-border: #7a5800;
+  --color-warning-text: #3d2c00;
+
+  --color-error-bg: #fcebec;
+  --color-error-border: #8f1d24;
+  --color-error-text: #4a0c10;
+
+  --color-focus: #0b3948;
+
+  /* Tipografi dan spasi berbasis rem agar aman di zoom 200% */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1rem;
+
+  /* Target sentuh minimum */
+  --touch-min: 44px;
+}

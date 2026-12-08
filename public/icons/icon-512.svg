@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Ikon TemanEvent">
+  <rect width="512" height="512" rx="84" fill="#114B5F" />
+  <path d="M128 170h256v54a32 32 0 0 0 0 64v54H128v-54a32 32 0 0 0 0-64v-54z" fill="#FFFFFF" />
+  <circle cx="256" cy="256" r="38" fill="#114B5F" />
+  <path d="M240 256l11 11 22-22" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>

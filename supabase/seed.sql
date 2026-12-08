@@ -1,0 +1,1 @@
+-- Data contoh (seed) akan diisi pada tugas T02 setelah skema database dan RLS dibuat.
