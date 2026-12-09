@@ -1,40 +1,77 @@
 :root {
-  /* Warna dasar (kontras >= 4,5:1 WCAG AA) */
+  /* Warna netral dan aksi (sesuai Design System PDF) */
   --color-bg: #ffffff;
-  --color-surface: #f4f7f8;
-  --color-surface-strong: #e3ecef;
-  --color-border: #8fa3ad;
-
-  --color-text: #141b1f;
-  --color-text-muted: #3e4c54;
-
-  --color-primary: #114b5f;
-  --color-primary-hover: #0b3948;
+  --color-primary: #243642;
+  --color-primary-hover: #17222b;
   --color-on-primary: #ffffff;
 
-  --color-warning-bg: #fff6db;
-  --color-warning-border: #7a5800;
-  --color-warning-text: #3d2c00;
+  --color-text: #17222b;
+  --color-text-muted: #46555f;
 
-  --color-error-bg: #fcebec;
-  --color-error-border: #8f1d24;
-  --color-error-text: #4a0c10;
+  --color-surface: #e2f1e7;
+  --color-surface-soft: #ebf0f3;
+  --color-border: #c4ced6;
+  --color-input-border: #46555f;
 
-  --color-focus: #0b3948;
+  --color-focus: #17222b;
 
-  /* Tipografi dan spasi berbasis rem agar aman di zoom 200% */
-  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
+  /* Warna status (selalu dipasangkan dengan ikon + gaya border + label teks) */
+  --color-success: #00785a;
+  --color-success-bg: #e2f1e7;
+  --color-success-border: #00785a;
+  --color-success-text: #00785a;
+
+  --color-warning: #7a5200;
+  --color-warning-bg: #fdf3d7;
+  --color-warning-border: #7a5200;
+  --color-warning-text: #7a5200;
+
+  --color-error: #b23a00;
+  --color-error-bg: #fcece6;
+  --color-error-border: #b23a00;
+  --color-error-text: #b23a00;
+
+  --color-info: #0072b2;
+  --color-info-bg: #eff4f6;
+  --color-info-border: #243642;
+  --color-info-text: #17222b;
+
+  /* Kategori peta (palet Okabe-Ito) */
+  --color-cat-toilet: #0072b2;
+  --color-cat-booth: #e69f00;
+  --color-cat-panggung: #009e73;
+  --color-cat-pintu: #56b4e9;
+  --color-cat-medis: #d55e00;
+  --color-cat-info: #cc79a7;
+
+  /* Tipografi */
+  --font-heading: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Public Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Spasi */
+  --space-xs: 0.25rem; /* 4px */
+  --space-sm: 0.5rem;  /* 8px */
+  --space-md: 1rem;    /* 16px */
+  --space-lg: 1.5rem;  /* 24px */
+  --space-xl: 2rem;    /* 32px */
+
+  --space-1: var(--space-xs);
+  --space-2: var(--space-sm);
   --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
+  --space-4: var(--space-md);
+  --space-6: var(--space-lg);
+  --space-8: var(--space-xl);
 
-  --radius-sm: 0.375rem;
-  --radius-md: 0.625rem;
-  --radius-lg: 1rem;
+  /* Radius */
+  --radius-none: 0;
+  --radius-sm: 0.25rem; /* 4px */
+  --radius-md: 0.5rem;  /* 8px */
+  --radius-lg: 0.5rem;  /* 8px */
 
   /* Target sentuh minimum */
   --touch-min: 44px;
+  --btn-height: 48px;
+  --pin-touch: 48px;
+  --help-fab-touch: 64px;
 }

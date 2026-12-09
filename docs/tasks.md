@@ -5,14 +5,14 @@ Satu tugas per sesi kerja. Kerjakan berurutan; tiap tugas menyebut spec dan depe
 ## Fase 3: MVP awal (11-17 Des)
 
 - [x] **T01 Scaffolding.** Repo, React (Vite) PWA dengan app shell, proyek Supabase, variabel lingkungan, struktur folder. Isi bagian "Perintah proyek" di `AGENTS.md`. Baca: `tech-stack.md`.
-- [ ] **T02 Skema database dan RLS.** Semua tabel, enum, aturan akses, bucket Storage, dan data contoh (seed), termasuk dua akun EO khusus yang dibuat manual. Baca: `data-model.md`. Dependensi: T01.
-- [ ] **T03 F03 Daftar/login pengunjung dan login EO.** Tidak ada pendaftaran EO. Dependensi: T02 (termasuk akun EO seed).
-- [ ] **T04 F04 CRUD event, sesi, booth, tipe tiket, dasbor sederhana.** Dependensi: T03.
-- [ ] **T05 F05 Editor peta.** Dependensi: T04.
-- [ ] **T06 F01 Peta interaktif (pengunjung).** Dependensi: T05 (atau seed pin).
-- [ ] **T07 F02 Beranda, detail event, jadwal.** Dependensi: T04.
-- [ ] **T08 F08 Kartu bicara.** Dependensi: T01. Bisa dikerjakan paralel.
-- [ ] **T09 Persiapan Midtrans.** Akun sandbox, kunci, kerangka Edge Function `create-transaction`, `payment-notification`, dan mode simulasi. Baca: `tech-stack.md`, `spec/F06`. Harus siap sebelum 18 Des.
+- [x] **T02 Skema database dan RLS.** Semua tabel, enum, aturan akses, bucket Storage, dan data contoh (seed), termasuk dua akun EO khusus yang dibuat manual. Baca: `data-model.md`. Dependensi: T01.
+- [x] **T03 F03 Daftar/login pengunjung dan login EO.** Tidak ada pendaftaran EO. Dependensi: T02 (termasuk akun EO seed).
+- [x] **T04 F04 CRUD event, sesi, booth, tipe tiket, dasbor sederhana.** Dependensi: T03.
+- [x] **T05 F05 Editor peta.** Dependensi: T04.
+- [x] **T06 F01 Peta interaktif (pengunjung).** Dependensi: T05 (atau seed pin).
+- [x] **T07 F02 Beranda, detail event, jadwal.** Dependensi: T04.
+- [x] **T08 F08 Kartu bicara.** Dependensi: T01. Bisa dikerjakan paralel.
+- [x] **T09 Persiapan Midtrans.** Akun sandbox, kunci, kerangka Edge Function `create-transaction`, `payment-notification`, dan mode simulasi. Baca: `tech-stack.md`, `spec/F06`. Harus siap sebelum 18 Des.
 
 Demo 17 Des: EO membuat event dan pin; pengunjung tanpa login melihat peta dan detail event; kartu bicara jalan offline.
 

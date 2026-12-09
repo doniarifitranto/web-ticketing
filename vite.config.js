@@ -13,7 +13,7 @@ export default defineConfig({
         short_name: 'TemanEvent',
         description:
           'Aplikasi tiket event ramah difabel dengan peta interaktif, kartu bicara offline, dan tombol bantuan.',
-        theme_color: '#114B5F',
+        theme_color: '#243642',
         background_color: '#FFFFFF',
         display: 'standalone',
         lang: 'id',
@@ -36,6 +36,22 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2}'],
         navigateFallback: '/index.html',
+        runtimeCaching: [
+          {
+            urlPattern: /\/storage\/v1\/object\/public\/event-maps\/.*/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'supabase-event-maps',
+              expiration: {
+                maxEntries: 20,
+                maxAgeSeconds: 60 * 60 * 24 * 14,
+              },
+              cacheableResponse: {
+                statuses: [0, 200],
+              },
+            },
+          },
+        ],
       },
     }),
   ],
